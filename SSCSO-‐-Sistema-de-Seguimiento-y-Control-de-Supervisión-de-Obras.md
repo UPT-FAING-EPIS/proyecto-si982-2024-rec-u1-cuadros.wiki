@@ -32,16 +32,16 @@ El sistema web SSCSO está diseñado para:
 # 2. Vista General del Producto
 ## 2.1 Resumen de necesidades de los interesados
 ### Administradores:
-• Gestionar el registro, actualización y eliminación de datos de trabajadores y obras.
-• Generar reportes detallados que incluyan costos y avances de obras.
-• Supervisar y controlar el acceso de los usuarios al sistema.
+- Gestionar el registro, actualización y eliminación de datos de trabajadores y obras.
+- Generar reportes detallados que incluyan costos y avances de obras.
+- Supervisar y controlar el acceso de los usuarios al sistema.
 ### Trabajadores:
-• Registrar información actualizada sobre las obras asignadas.
-• Consultar el estado de las obras y sus reportes.
+- Registrar información actualizada sobre las obras asignadas.
+- Consultar el estado de las obras y sus reportes.
 ### Empresa
-• Mejorar la eficiencia operativa en la supervisión de obras.
-• Reducir el tiempo invertido en procesos manuales.
-• Garantizar la transparencia y trazabilidad en la información registrada.
+- Mejorar la eficiencia operativa en la supervisión de obras.
+- Reducir el tiempo invertido en procesos manuales.
+- Garantizar la transparencia y trazabilidad en la información registrada.
 
 ## 2.2 Roadmap del producto
 ### Fase 1:
