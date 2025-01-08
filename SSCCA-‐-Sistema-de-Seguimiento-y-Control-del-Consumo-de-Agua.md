@@ -1,8 +1,11 @@
-SSCCA - Sistema de Seguimiento y Control del Consumo de Agua
+SSCSO - Sistema de Seguimiento y Control de Supervisión de Obras
 # 1. Introducción
 ## 1.1 Definición del problema
-El desperdicio de agua es una problemática global que afecta tanto a los recursos naturales como al medio ambiente. Muchas personas no tienen acceso a herramientas efectivas para monitorear y optimizar su consumo de agua. Además, la falta de educación sobre la importancia de la conservación del agua es una barrera para adoptar prácticas sostenibles.
-El sistema web  ofrece una solución accesible desde cualquier dispositivo conectado a Internet, permitiendo a los usuarios registrar, analizar y optimizar su consumo de agua. Este sistema tiene como objetivo ayudar a los usuarios a comprender cómo sus hábitos de consumo impactan en el medio ambiente y fomentar cambios hacia una utilización más responsable y eficiente del agua.
+La gestión tradicional de la supervisión de obras presenta problemas como:
+### - Demoras en la generación de reportes debido a procesos manuales.
+### - Errores de tipificación y duplicidad de registros de obras.
+### - Dificultades para visualizar información consolidada y centralizada sobre el estado de las obras.
+El sistema web SSCSO busca solucionar estas dificultades mediante la automatización de procesos, garantizando la integridad, confidencialidad y disponibilidad de la información en tiempo real. Además, mejora la capacidad de los usuarios para gestionar obras de manera eficiente y ofrece herramientas para una supervisión clara y accesible.
 
 ## 1.2 Objetivo general y objetivos específicos
 ### Objetivo General:
