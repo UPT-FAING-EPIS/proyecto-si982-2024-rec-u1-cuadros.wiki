@@ -24,7 +24,7 @@ El sistema web SSCSO está diseñado para:
 - **Trabajadores:** Registrar información sobre las obras asignadas y generar reportes requeridos.
 ### Funciones principales:
 - Registro y actualización de información de obras.
-- Generación automática de reportes en diferentes periodos(diarios, semanales, mensuales y anuales).
+- Generación automática de reportes en diferentes periodos (diarios, semanales, mensuales y anuales).
 - Gestión de usuarios y asignación de roles.
 - Centralización de la información para visualización clara y organizada.
 - Alta disponibilidad del sistema 24/7.
