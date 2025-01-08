@@ -19,10 +19,15 @@ Desarrollar un sistema web que permita gestionar y supervisar obras, optimizando
 - Mejorar la toma de decisiones a través de reportes detallados y actualizados en tiempo real.
 
 ## 1.3 Alcance
-El sistema está diseñado para ser utilizado por hogares, familias y pequeños negocios. Las funcionalidades incluyen:
-• Registro manual o automático del consumo de agua.
-• Visualización de estadísticas sobre el consumo con comparaciones y metas de ahorro.
-• Alertas y recomendaciones personalizadas para optimizar el uso del agua.
+El sistema web SSCSO está diseñado para:
+• Administradores: Supervisar y gestionar módulos de control de obras y usuarios.
+• Trabajadores: Registrar información sobre las obras asignadas y generar reportes requeridos.
+### Funciones principales:
+- Registro y actualización de información de obras.
+- Generación automática de reportes en diferentes periodos(diarios, semanales, mensuales y anuales).
+- Gestión de usuarios y asignación de roles.
+- Centralización de la información para visualización clara y organizada.
+- Alta disponibilidad del sistema 24/7.
 
 # 2. Vista General del Producto
 ## 2.1 Resumen de necesidades de los interesados
