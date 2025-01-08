@@ -20,9 +20,8 @@ Desarrollar un sistema web que permita gestionar y supervisar obras, optimizando
 
 ## 1.3 Alcance
 El sistema web SSCSO está diseñado para:
-
-• Administradores: Supervisar y gestionar módulos de control de obras y usuarios.
-• Trabajadores: Registrar información sobre las obras asignadas y generar reportes requeridos.
+- Administradores: Supervisar y gestionar módulos de control de obras y usuarios.
+- Trabajadores: Registrar información sobre las obras asignadas y generar reportes requeridos.
 ### Funciones principales:
 - Registro y actualización de información de obras.
 - Generación automática de reportes en diferentes periodos(diarios, semanales, mensuales y anuales).
