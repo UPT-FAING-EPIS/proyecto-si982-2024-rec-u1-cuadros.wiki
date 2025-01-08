@@ -38,7 +38,7 @@ El sistema web SSCSO está diseñado para:
 ### Trabajadores:
 - Registrar información actualizada sobre las obras asignadas.
 - Consultar el estado de las obras y sus reportes.
-### Empresa
+### Empresa:
 - Mejorar la eficiencia operativa en la supervisión de obras.
 - Reducir el tiempo invertido en procesos manuales.
 - Garantizar la transparencia y trazabilidad en la información registrada.
@@ -62,27 +62,16 @@ El sistema web SSCSO está diseñado para:
 
 # 3. Estudio de Factibilidad
 ## 3.1 Perspectiva del producto
-El sistema web está diseñado para ser accesible desde cualquier dispositivo con conexión a internet, lo que facilita su adopción en hogares y pequeños negocios. Al no haber un modelo de monetización, el sistema busca garantizar su uso masivo y acceso gratuito a todas las funcionalidades, permitiendo que cualquier usuario pueda mejorar sus hábitos de consumo de agua sin barreras económicas.
+El sistema web SSCSO es una solución accesible que centraliza la información relacionada con la supervisión de obras. Su implementación optimizara los procesos actuales, reducirá el tiempo de respuesta y garantizara la disponibilidad de la información en tiempo real. Además, su diseño modular permitirá futuras mejoras y adaptaciones según las necesidades de la empresa.
 
 ## 3.2 Costos y precios
 ### Costos estimados del desarrollo inicial:
-• Frontend (interfaz de usuario):
-Desarrollo utilizando tecnologías como HTML, CSS, JavaScript y frameworks ligeros como Bootstrap.
-Costo estimado:
-
-• Base de datos y servidor:
-Utilización de servicios en la nube como Firebase o DigitalOcean para alojar el sistema y almacenar los registros de consumo.
-Costo estimado:
-
-### Modelo de acceso:
-• Acceso gratuito para todos los usuarios:
-El sistema será completamente gratuito para todos los usuarios, con todas las funciones disponibles sin restricciones de pago.
-• Recursos educativos gratuitos:
-Todos los usuarios podrán acceder a artículos, tutoriales y consejos prácticos sobre la conservación del agua sin necesidad de pagar.
-
+- Diseño de interfaz:
+- Configuración de base de datos:
+- Hosting y dominio:
 ### Mantenimiento anual:
-• Actualizaciones y soporte técnico:
-Costo estimado:
+- Actualizaciones del sistema:
+- Soporte técnico:
 
 ## 3.3 Licenciamiento e instalación
 • Licenciamiento:
