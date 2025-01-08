@@ -45,15 +45,20 @@ El sistema web SSCSO está diseñado para:
 
 ## 2.2 Roadmap del producto
 ### Fase 1:
-- Diseño de la interfaz de usuario con un enfoque en simplicidad y facilidad de uso.
-- Implementación del módulo Registrar Usuario(administradores y trabajadores).
-- Implementación del módulo Gestionar Obra(registrar, editar, eliminar).
-- Creación de una base de datos centralizada para almacenar información de obras y usuarios.
+- Diseñar la interfaz de usuario con un enfoque en simplicidad y facilidad de uso.
+- Implementar módulo Registrar Usuario(administradores y trabajadores).
+- Implementar módulo Gestionar Obra(registrar, editar, eliminar).
+- Crear una base de datos centralizada para almacenar información de obras y usuarios.
 
 ### Fase 2:
-• Integración de una base de datos simple para almacenar los registros de consumo de agua.
-• Desarrollo de recomendaciones personalizadas basadas en el consumo histórico del usuario.
-• Creación de contenido educativo, como artículos interactivos sobre la conservación del agua.
+- Generar reportes automáticos diarios, semanales, mensuales y anuales.
+- Implementar filtros para consultas especificas por fechas o tipos de obra.
+- Integrar medidas de seguridad básicas para proteger los datos almacenados.
+
+### Fase 3:
+- Realizar pruebas funcionales y de usabilidad para garantizar el correcto funcionamiento del sistema.
+- Optimizar la interfaz grafica basada en el feedback recibido.
+- Levantar el sistema en un entorno web accesible para los usuarios.
 
 # 3. Estudio de Factibilidad
 ## 3.1 Perspectiva del producto
