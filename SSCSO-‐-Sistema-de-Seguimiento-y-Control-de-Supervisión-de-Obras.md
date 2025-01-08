@@ -75,4 +75,5 @@ El sistema web SSCSO es una solución accesible que centraliza la información r
 
 ## 3.3 Licenciamiento e instalación
 **- Licenciamiento:** Estará licenciado para uso exclusivo de la empresa con posibilidad de expansión a otras empresas interesadas en soluciones similares.
+
 **- Instalación:** Se realizara a través de una URL publica, con acceso restringido mediante credenciales para garantizar la seguridad.
