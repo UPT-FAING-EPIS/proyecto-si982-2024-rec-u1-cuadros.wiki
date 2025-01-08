@@ -10,12 +10,13 @@ El sistema web SSCSO busca solucionar estas dificultades mediante la automatizac
 
 ## 1.2 Objetivo general y objetivos específicos
 ### Objetivo General:
-Desarrollar un sistema web gratuito que permita a los usuarios monitorear, analizar y optimizar su consumo de agua, promoviendo hábitos sostenibles y reduciendo el desperdicio de este recurso vital.
+Desarrollar un sistema web que permita gestionar y supervisar obras, optimizando los procesos de registro, consulta y generación de reportes, garantizando la eficiencia y la integridad de la información.
 ### Objetivos Específicos:
-- Proveer un panel web para registrar y visualizar el consumo diario de agua de manera sencilla y accesible.
-- Implementar alertas personalizables que notifiquen a los usuarios sobre excesos en su consumo y sugerencias para corregirlo.
-- Ofrecer recomendaciones prácticas y educativas basadas en patrones de consumo para fomentar la reducción del desperdicio de agua.
-- Educar a los usuarios sobre la importancia de la conservación del agua mediante contenido interactivo, tutoriales y artículos.
+- Permitir a los administradores y trabajadores registrar y gestionar obras de manera centralizada.
+- Facilitar la generación de reportes de supervisión de obras diarios, semanales, mensuales y anuales.
+- Reducir errores y duplicidad de información mediante un sistema único y centralizado.
+- Proporcionar una interfaz intuitiva y fácil de usar para visualizar el estado de las obras.
+- Mejorar la toma de decisiones a través de reportes detallados y actualizados en tiempo real.
 
 ## 1.3 Alcance
 El sistema está diseñado para ser utilizado por hogares, familias y pequeños negocios. Las funcionalidades incluyen:
