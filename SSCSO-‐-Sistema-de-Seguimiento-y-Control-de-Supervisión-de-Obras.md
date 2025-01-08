@@ -46,7 +46,8 @@ El sistema web SSCSO está diseñado para:
 ## 2.2 Roadmap del producto
 ### Fase 1:
 - Diseño de la interfaz de usuario con un enfoque en simplicidad y facilidad de uso.
-- Implementación de módulos básicos (Registrar usuario(administradores y trabajadores), Gestionar obras(registrar, editar y eliminar)).
+- Implementación del módulo Registrar Usuario(administradores y trabajadores).
+- Implementación del módulo Gestionar Obra(registrar, editar, eliminar).
 - Creación de una base de datos centralizada para almacenar información de obras y usuarios.
 
 ### Fase 2:
