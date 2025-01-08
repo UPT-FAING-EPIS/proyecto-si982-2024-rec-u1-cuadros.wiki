@@ -2,9 +2,9 @@ SSCSO - Sistema de Seguimiento y Control de Supervisión de Obras
 # 1. Introducción
 ## 1.1 Definición del problema
 La gestión tradicional de la supervisión de obras presenta problemas como:
-### - Demoras en la generación de reportes debido a procesos manuales.
-### - Errores de tipificación y duplicidad de registros de obras.
-### - Dificultades para visualizar información consolidada y centralizada sobre el estado de las obras.
+- Demoras en la generación de reportes debido a procesos manuales.
+- Errores de tipificación y duplicidad de registros de obras.
+- Dificultades para visualizar información consolidada y centralizada sobre el estado de las obras.
 El sistema web SSCSO busca solucionar estas dificultades mediante la automatización de procesos, garantizando la integridad, confidencialidad y disponibilidad de la información en tiempo real. Además, mejora la capacidad de los usuarios para gestionar obras de manera eficiente y ofrece herramientas para una supervisión clara y accesible.
 
 ## 1.2 Objetivo general y objetivos específicos
