@@ -66,12 +66,12 @@ El sistema web SSCSO es una solución accesible que centraliza la información r
 
 ## 3.2 Costos y precios
 ### Costos estimados del desarrollo inicial:
-- Diseño de interfaz: S/. 1,500 - S/. 2,000
-- Configuración de base de datos: S/. 1,000 - S/. 1,200
-- Hosting y dominio: S/. 300 - S/. 500
+**- Diseño de interfaz:** S/. 1,500 - S/. 2,000
+**- Configuración de base de datos:** S/. 1,000 - S/. 1,200
+**- Hosting y dominio:** S/. 300 - S/. 500
 ### Mantenimiento anual:
-- Actualizaciones del sistema: S/. 500 - S/. 1,000
-- Soporte técnico: S/. 400 - S/. 600
+**- Actualizaciones del sistema:** S/. 500 - S/. 1,000
+**- Soporte técnico:** S/. 400 - S/. 600
 
 ## 3.3 Licenciamiento e instalación
 **- Licenciamiento:** Estará licenciado para uso exclusivo de la empresa con posibilidad de expansión a otras empresas interesadas en soluciones similares.
