@@ -74,8 +74,5 @@ El sistema web SSCSO es una solución accesible que centraliza la información r
 - Soporte técnico:
 
 ## 3.3 Licenciamiento e instalación
-• Licenciamiento:
-El sistema web será de acceso libre y gratuito para todos los usuarios, sin necesidad de licencias de pago.
-o No se requiere una licencia para su uso personal ni empresarial.
-• Instalación y acceso:
-o Acceso público: Los usuarios podrán acceder al sistema mediante una URL pública sin tener que realizar ningún pago, solo registro.
+**- Licenciamiento:** Estará licenciado para uso exclusivo de la empresa con posibilidad de expansión a otras empresas interesadas en soluciones similares.
+**- Instalación:** Se realizara a través de una URL publica, con acceso restringido mediante credenciales para garantizar la seguridad.
